@@ -40,7 +40,7 @@ BLIP_BASE_URL = settings.blip_base_url
 # Mapeamento de Roteadores para Tokens. Use letras minúsculas.
 ROUTER_TOKENS_MAP = {
     "routermktb2bfb": settings.routermktb2bfb,
-    "b2cinsidesales": settings.b2cinsidesales,
+    "b2cinsidesales": "Key YjJjaW5zaWRlc2FsZXM6Zk9FVDgxUTlOV1VIaVZGVWc3ZUM=",
     # Adicione mais roteadores conforme necessário
 }
 
@@ -238,3 +238,4 @@ async def disparo_e_redirecionamento(data: BlipRedirecionamento):
                 "bloco_destino": data.block_id,
             },
         }
+
